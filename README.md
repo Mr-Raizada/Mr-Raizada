@@ -72,7 +72,9 @@ I build automated data-quality systems for large-scale catalogs. At Amazon I own
 
 ## ⚡ Currently building
 
-- **Catalog Quality Intelligence** — a GCP pipeline: Python → GCS → BigQuery → data-quality scoring → BigQuery ML defect classifier. [Source](https://github.com/Mr-Raizada/ProjPortfolio/tree/main/projects/gcp-catalog-quality-pipeline)
+- **Catalog Quality Intelligence** — a GCP pipeline: Python → GCS → BigQuery → data-quality scoring → BigQuery ML defect classifier, now with serving views, SQL assertions and a Looker Studio guide. [Source](https://github.com/Mr-Raizada/ProjPortfolio/tree/main/projects/gcp-catalog-quality-pipeline)
+- **ML Defect Classifier** — leakage-free features, MLflow tracking, SHAP-ready explanations, PSI drift checks and a FastAPI endpoint. Local ROC-AUC 0.9947. [Source](https://github.com/Mr-Raizada/ProjPortfolio/tree/main/projects/ml-defect-classifier)
+- **RAG + MCP Assistant** — grounded policy answers with TF-IDF retrieval, MCP-style tools and an 8-question eval set (`hit_rate@3` 100%). [Source](https://github.com/Mr-Raizada/ProjPortfolio/tree/main/projects/rag-mcp-assistant)
 - **BytePairEncoding** — from-scratch BPE tokenizer, the subword algorithm behind many LLMs. [Source](https://github.com/Mr-Raizada/BytePairEncoding)
 - **MCP servers on AWS** — containerized Model Context Protocol deployment guidance with OAuth 2.0. [Source](https://github.com/Mr-Raizada/guidance-for-deploying-model-context-protocol-servers-on-aws)
 
